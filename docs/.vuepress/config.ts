@@ -62,6 +62,14 @@ export default defineUserConfig({
     search: { provider: 'local' },
 
     /**
+     * markdown 扩展，学习笔记里会用到数学公式
+     * @see https://theme-plume.vuejs.press/config/markdown/
+     */
+    markdown: {
+      math: { type: 'katex' },
+    },
+
+    /**
      * Algolia DocSearch
      * 启用此搜索需要将 本地搜索 search 设置为 false
      * @see https://theme-plume.vuejs.press/config/plugins/search/#algolia-docsearch

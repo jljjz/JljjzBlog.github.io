@@ -9,5 +9,6 @@ import { defineNavbarConfig } from 'vuepress-theme-plume'
 export default defineNavbarConfig([
   { text: '首页', link: '/' },
   { text: '博客', link: '/blog/' },
+  { text: '学习笔记', link: '/learn/' },
   // { text: '剧本', link: '/script/' },
 ])

@@ -56,6 +56,18 @@ const script = defineCollection({
 })
 */
 
+const learn = defineCollection({
+  // doc 类型，用于实现带侧边导航栏的笔记、知识库
+  type: 'doc',
+  // 笔记所在目录，相对于 `docs`
+  dir: 'learn',
+  title: '学习笔记',
+  link: '/learn/',
+  linkPrefix: '/learn/',
+  // 根据目录结构自动生成侧边栏
+  sidebar: 'auto',
+})
+
 /**
  * 导出所有的 collections
  * (blog 为博客示例，如果不需要博客功能，请删除)
@@ -63,5 +75,6 @@ const script = defineCollection({
  */
 export default defineCollections([
   blog,
+  learn,
   // script
 ])
