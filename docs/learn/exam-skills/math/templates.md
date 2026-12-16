@@ -1,7 +1,7 @@
 ---
 title: 数学·答题模板
 createTime: 2026/12/16 10:00:00
-permalink: /learn/testpaper/shuxue/templates/
+permalink: /learn/exam-skills/math/templates/
 ---
 
 ## 零、选填四技

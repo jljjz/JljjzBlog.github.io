@@ -1,7 +1,7 @@
 ---
 title: 英语·出题规律
 createTime: 2026/12/16 10:00:00
-permalink: /learn/testpaper/yingyu/
+permalink: /learn/exam-skills/english/
 ---
 
 英语的规律非常硬：**阅读理解的四类题、七选五的逻辑词、语法填空的十个空位，几乎年年重复同一批考点**。这门课本质上是一套可以穷举的规则系统。

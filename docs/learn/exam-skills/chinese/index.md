@@ -1,7 +1,7 @@
 ---
 title: 语文·出题规律
 createTime: 2026/12/16 10:00:00
-permalink: /learn/testpaper/yuwen/
+permalink: /learn/exam-skills/chinese/
 ---
 
 语文的规律性比大部分人以为的强得多。除了作文，其余 90 分的板块全部是「按点给分 + 答案来自原文」，可以像理科一样建模。

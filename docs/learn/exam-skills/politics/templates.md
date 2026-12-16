@@ -1,7 +1,7 @@
 ---
 title: 政治·答题模板（会考）
 createTime: 2026/12/16 10:00:00
-permalink: /learn/testpaper/zhengzhi/templates/
+permalink: /learn/exam-skills/politics/templates/
 ---
 
 ## 零、通用两步

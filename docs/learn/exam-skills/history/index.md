@@ -1,7 +1,7 @@
 ---
 title: 历史·出题规律（会考）
 createTime: 2026/12/16 10:00:00
-permalink: /learn/testpaper/lishi/
+permalink: /learn/exam-skills/history/
 ---
 
 会考历史的核心是**时间线 + 主干史实 + 材料信息提取**。它不要求深度论证，要求的是"知道什么时候发生了什么、能对材料做概括和对应"。

@@ -1,7 +1,7 @@
 ---
 title: 数学·出题规律
 createTime: 2026/12/16 10:00:00
-permalink: /learn/testpaper/shuxue/
+permalink: /learn/exam-skills/math/
 ---
 
 数学是九科里最"可建模"的一科：题型有限、位置固定、分值固定。看懂卷面结构，等于提前知道每道题在考什么。

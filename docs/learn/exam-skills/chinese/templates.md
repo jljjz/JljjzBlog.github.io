@@ -1,7 +1,7 @@
 ---
 title: 语文·答题模板
 createTime: 2026/12/16 10:00:00
-permalink: /learn/testpaper/yuwen/templates/
+permalink: /learn/exam-skills/chinese/templates/
 ---
 
 模板不是背下来的作文，是**先算清要写几点、每点说什么，再往格子里填内容**。下面每一条都写成可以直接照抄的结构。

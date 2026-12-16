@@ -1,7 +1,7 @@
 ---
 title: 地理·出题规律（会考）
 createTime: 2026/12/16 10:00:00
-permalink: /learn/testpaper/dili/
+permalink: /learn/exam-skills/geography/
 ---
 
 会考地理的特点是**无图不成题**。几乎所有题目都挂在某张图或某个区域上，考的是"把图中信息套进原理框架"。它比历史政治更需要推理，但规律同样很硬。

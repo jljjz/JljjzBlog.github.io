@@ -1,7 +1,7 @@
 ---
 title: 化学·出题规律
 createTime: 2026/12/16 10:00:00
-permalink: /learn/testpaper/huaxue/
+permalink: /learn/exam-skills/chemistry/
 ---
 
 化学是"一半记忆一半推理"的学科，但真正拉开分差的不是背得多少，而是**能不能把一道陌生工艺流程拆成"预处理—反应—分离"三段**。它的题型比物理更固定。

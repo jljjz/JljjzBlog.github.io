@@ -1,7 +1,7 @@
 ---
 title: 生物·答题模板
 createTime: 2026/12/16 10:00:00
-permalink: /learn/testpaper/shengwu/templates/
+permalink: /learn/exam-skills/biology/templates/
 ---
 
 ## 零、选择题三查

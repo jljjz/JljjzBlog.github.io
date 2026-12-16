@@ -1,7 +1,7 @@
 ---
 title: 物理·出题规律
 createTime: 2026/12/16 10:00:00
-permalink: /learn/testpaper/wuli/
+permalink: /learn/exam-skills/physics/
 ---
 
 物理是最"模型化"的一科：卷面上的题几乎都能归到二十来个经典模型上。真正的门槛不在计算，在于**能不能认出这是哪个模型、该用哪套方程**。

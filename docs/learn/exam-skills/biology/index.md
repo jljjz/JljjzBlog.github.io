@@ -1,7 +1,7 @@
 ---
 title: 生物·出题规律
 createTime: 2026/12/16 10:00:00
-permalink: /learn/testpaper/shengwu/
+permalink: /learn/exam-skills/biology/
 ---
 
 生物是"读得懂就做得出"的一科，扣分几乎全集中在两处：**概念边界模糊**和**长句表达不严谨**。它的题目难度不高，但表述精度要求极高。

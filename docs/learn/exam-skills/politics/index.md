@@ -1,7 +1,7 @@
 ---
 title: 政治·出题规律（会考）
 createTime: 2026/12/16 10:00:00
-permalink: /learn/testpaper/zhengzhi/
+permalink: /learn/exam-skills/politics/
 ---
 
 会考政治和高考政治完全不是一个难度层级。合格考只考**主干知识 + 基本判断能力**，不考深度辨析，投入产出比很高，重点是把课本目录背成结构。

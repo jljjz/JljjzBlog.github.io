@@ -64,8 +64,82 @@ const learn = defineCollection({
   title: '学习笔记',
   link: '/learn/',
   linkPrefix: '/learn/',
-  // 根据目录结构自动生成侧边栏
-  sidebar: 'auto',
+  // 手写侧边栏，目录用英文单词，侧边栏显示中文名称
+  sidebar: [
+    { text: '考试技巧', link: '/learn/exam-skills/' },
+    {
+      text: '语文',
+      collapsed: true,
+      items: [
+        { text: '出题规律', link: '/learn/exam-skills/chinese/' },
+        { text: '答题模板', link: '/learn/exam-skills/chinese/templates/' },
+      ],
+    },
+    {
+      text: '数学',
+      collapsed: true,
+      items: [
+        { text: '出题规律', link: '/learn/exam-skills/math/' },
+        { text: '答题模板', link: '/learn/exam-skills/math/templates/' },
+      ],
+    },
+    {
+      text: '英语',
+      collapsed: true,
+      items: [
+        { text: '出题规律', link: '/learn/exam-skills/english/' },
+        { text: '答题模板', link: '/learn/exam-skills/english/templates/' },
+      ],
+    },
+    {
+      text: '物理',
+      collapsed: true,
+      items: [
+        { text: '出题规律', link: '/learn/exam-skills/physics/' },
+        { text: '答题模板', link: '/learn/exam-skills/physics/templates/' },
+      ],
+    },
+    {
+      text: '化学',
+      collapsed: true,
+      items: [
+        { text: '出题规律', link: '/learn/exam-skills/chemistry/' },
+        { text: '答题模板', link: '/learn/exam-skills/chemistry/templates/' },
+      ],
+    },
+    {
+      text: '生物',
+      collapsed: true,
+      items: [
+        { text: '出题规律', link: '/learn/exam-skills/biology/' },
+        { text: '答题模板', link: '/learn/exam-skills/biology/templates/' },
+      ],
+    },
+    {
+      text: '政治',
+      collapsed: true,
+      items: [
+        { text: '出题规律', link: '/learn/exam-skills/politics/' },
+        { text: '答题模板', link: '/learn/exam-skills/politics/templates/' },
+      ],
+    },
+    {
+      text: '历史',
+      collapsed: true,
+      items: [
+        { text: '出题规律', link: '/learn/exam-skills/history/' },
+        { text: '答题模板', link: '/learn/exam-skills/history/templates/' },
+      ],
+    },
+    {
+      text: '地理',
+      collapsed: true,
+      items: [
+        { text: '出题规律', link: '/learn/exam-skills/geography/' },
+        { text: '答题模板', link: '/learn/exam-skills/geography/templates/' },
+      ],
+    },
+  ],
 })
 
 /**

@@ -1,7 +1,7 @@
 ---
 title: 地理·答题模板（会考）
 createTime: 2026/12/16 10:00:00
-permalink: /learn/testpaper/dili/templates/
+permalink: /learn/exam-skills/geography/templates/
 ---
 
 ## 零、通用三步

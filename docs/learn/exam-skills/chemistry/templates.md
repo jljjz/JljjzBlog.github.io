@@ -1,7 +1,7 @@
 ---
 title: 化学·答题模板
 createTime: 2026/12/16 10:00:00
-permalink: /learn/testpaper/huaxue/templates/
+permalink: /learn/exam-skills/chemistry/templates/
 ---
 
 ## 零、选择题四技

@@ -1,7 +1,7 @@
 ---
 title: 英语·答题模板
 createTime: 2026/12/16 10:00:00
-permalink: /learn/testpaper/yingyu/templates/
+permalink: /learn/exam-skills/english/templates/
 ---
 
 ## 零、通用流程

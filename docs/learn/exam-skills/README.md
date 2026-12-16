@@ -1,7 +1,7 @@
 ---
 title: 试卷规律与答题模板
 createTime: 2026/12/16 10:00:00
-permalink: /learn/testpaper/
+permalink: /learn/exam-skills/
 ---
 
 九科的卷面结构、出题规律、题型答题模板。高考六科按新高考结构整理，政史地按学业水平合格考（会考）结构整理。
@@ -61,33 +61,33 @@ permalink: /learn/testpaper/
 ## 目录结构
 
 ```text
-docs/learn/testpaper/
-├── README.md            九科总览与通用答题法
-├── yuwen/               语文
+docs/learn/exam-skills/
+├── README.md            考试技巧总览与通用答题法
+├── chinese/             语文
 │   ├── index.md         试卷结构与出题规律
 │   └── templates.md     阅读、文言、语用、作文模板
-├── shuxue/              数学
+├── math/                数学
 │   ├── index.md         新结构分布与命题规律
 │   └── templates.md     选填技巧与六大解答题模板
-├── yingyu/              英语
+├── english/             英语
 │   ├── index.md         七大板块命题规律
 │   └── templates.md     应用文五类模板与读后续写框架
-├── wuli/                物理
+├── physics/             物理
 │   ├── index.md         模型化命题与高频情景
 │   └── templates.md     实验题与计算题规范模板
-├── huaxue/              化学
+├── chemistry/           化学
 │   ├── index.md         工艺流程与探究题的命题套路
 │   └── templates.md     工艺流程、实验、有机推断模板
-├── shengwu/             生物
+├── biology/             生物
 │   ├── index.md         概念辨析与长句表达的命题逻辑
 │   └── templates.md     遗传、实验设计、原因分析模板
-├── zhengzhi/            政治（会考）
+├── politics/            政治（会考）
 │   ├── index.md         合格考结构与基础题规律
 │   └── templates.md     选择题与材料题模板
-├── lishi/               历史（会考）
+├── history/             历史（会考）
 │   ├── index.md         时间线与主干知识规律
 │   └── templates.md     材料概括、分析、评价、论述模板
-└── dili/                地理（会考）
+└── geography/           地理（会考）
     ├── index.md         图表判读与区域分析规律
     └── templates.md     区位、气候、水文分析模板
 ```
@@ -96,12 +96,12 @@ docs/learn/testpaper/
 
 | 科目 | 出题规律 | 答题模板 |
 | --- | --- | --- |
-| 语文 | [查看](/learn/testpaper/yuwen/) | [查看](/learn/testpaper/yuwen/templates/) |
-| 数学 | [查看](/learn/testpaper/shuxue/) | [查看](/learn/testpaper/shuxue/templates/) |
-| 英语 | [查看](/learn/testpaper/yingyu/) | [查看](/learn/testpaper/yingyu/templates/) |
-| 物理 | [查看](/learn/testpaper/wuli/) | [查看](/learn/testpaper/wuli/templates/) |
-| 化学 | [查看](/learn/testpaper/huaxue/) | [查看](/learn/testpaper/huaxue/templates/) |
-| 生物 | [查看](/learn/testpaper/shengwu/) | [查看](/learn/testpaper/shengwu/templates/) |
-| 政治 | [查看](/learn/testpaper/zhengzhi/) | [查看](/learn/testpaper/zhengzhi/templates/) |
-| 历史 | [查看](/learn/testpaper/lishi/) | [查看](/learn/testpaper/lishi/templates/) |
-| 地理 | [查看](/learn/testpaper/dili/) | [查看](/learn/testpaper/dili/templates/) |
+| 语文 | [查看](/learn/exam-skills/chinese/) | [查看](/learn/exam-skills/chinese/templates/) |
+| 数学 | [查看](/learn/exam-skills/math/) | [查看](/learn/exam-skills/math/templates/) |
+| 英语 | [查看](/learn/exam-skills/english/) | [查看](/learn/exam-skills/english/templates/) |
+| 物理 | [查看](/learn/exam-skills/physics/) | [查看](/learn/exam-skills/physics/templates/) |
+| 化学 | [查看](/learn/exam-skills/chemistry/) | [查看](/learn/exam-skills/chemistry/templates/) |
+| 生物 | [查看](/learn/exam-skills/biology/) | [查看](/learn/exam-skills/biology/templates/) |
+| 政治 | [查看](/learn/exam-skills/politics/) | [查看](/learn/exam-skills/politics/templates/) |
+| 历史 | [查看](/learn/exam-skills/history/) | [查看](/learn/exam-skills/history/templates/) |
+| 地理 | [查看](/learn/exam-skills/geography/) | [查看](/learn/exam-skills/geography/templates/) |
